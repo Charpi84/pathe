@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scéances des films actuellement au cinéma - Pathé</title>
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <meta name="description"
+        content="Consultez les séances des films actuellement à l'affiche dans les cinémas Pathé, filtrez par genre, salle ou langue, et réservez vos places facilement.">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body>
+    <header class="bg-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <ul>
+                    <li><a href="../index.html" title="Retour à l'accueil">Accueil</a></li>
+                    <li><img src="../assets/images/pictos/fleche.png" alt="Picto d'un chevron vers la droite" class="icon"></li>
+                    <li><a href="choisir-une-seance.html" title="Choisir une séance" class="active">Choisir une scéance</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="../index.html" title="Retour à la page d'accueil'" class="btn-primary"><img src="../assets/images/pictos/fleche.png" alt="Picto d'un chevron vers la gauche" class="icon rotate-180">Retour</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container-films">
+            <section class="filter">
+
+                <!-- Filtre par genre de film -->
+                <div class="filter-group">
+                    <select id="genre-select">
+                        <option value disabled selected>Genres</option>
+                        <option value>Tous</option>
+                        <option value="Action">Action</option>
+                        <option value="Animation">Animation</option>
+                        <option value="Arts Martiaux">Arts Martiaux</option>
+                        <option value="Aventure">Aventure</option>
+                        <option value="Comédie">Comédie</option>
+                        <option value="Épouvante">Épouvante</option>
+                        <option value="Fantastique">Fantastique</option>
+                        <option value="Thriller">Thriller</option>
+                    </select>
+                </div>
+
+                <!-- Filtre par type de salle -->
+                <div class="filter-group">
+                    <select id="salle-select">
+                        <option value disabled selected>Salles</option>
+                        <option value>Toutes</option>
+                        <option value="imax">IMAX</option>
+                        <option value="4k">4K</option>
+                        <option value="4D">4DX</option>
+                    </select>
+                </div>
+
+                <!-- Filtre par langue -->
+                <div class="filter-group">
+                    <select id="langue-select">
+                        <option value disabled selected>Langues</option>
+                        <option value>Toutes</option>
+                        <option value="vf">VF</option>
+                        <option value="vost">VOSTFR</option>
+                    </select>
+                </div>
+
+                <!-- Barre de recherche -->
+                <div class="filter-group">
+                    <img src="../assets/images/pictos/loupe.png" alt="Picto d'une loupe" class="picto loupe icon">
+                    <input type="text" id="search-input" placeholder="Rechercher ...">
+                </div>
+            </section>
+
+            <section class="films-section">
+                <div id="films" class="row">
+                    <!-- Les films seront affichés ici par JavaScript -->
+                </div>
+            </section>
+            <button class="btn-icon" id="back-to-top"><img src="../assets/images/pictos/fleche.png"
+                    alt="Picto d'un chevron vers le haut" class="fleche-top"></button>
+        </div>
+    </main>
+    <script src="../assets/js/films.js"></script>
+    <script src="../assets/js/animations.js"></script>
+</body>
+
+</html>
